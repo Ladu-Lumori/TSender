@@ -8,7 +8,7 @@ export default function Header() {
       <h1 className="text-2xl font-bold text-gray-800">TSender</h1>
       <div className="flex items-center gap-4">
         <a
-          href="https://github.com/your-username/your-repo"
+          href="https://github.com/Ladu-Lumori/TSender"
           target="_blank"
           rel="noopener noreferrer"
           className="flex items-center gap-2 px-3 py-2 text-gray-600 hover:text-gray-900 transition-colors duration-200"
