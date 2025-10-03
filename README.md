@@ -1,3 +1,3 @@
 ## TSensder Replica
 
-- Basically replicate the entire TSender application.
+- Basically replicated the entire TSender application.

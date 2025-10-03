@@ -1,4 +1,3 @@
-// components/Header.tsx
 import { ConnectButton } from "@rainbow-me/rainbowkit";
 import { FaGithub } from "react-icons/fa";
 
@@ -13,7 +12,7 @@ export default function Header() {
           rel="noopener noreferrer"
           className="flex items-center gap-2 px-3 py-2 text-gray-600 hover:text-gray-900 transition-colors duration-200"
         >
-          <FaGithub size={20} />
+          <FaGithub size={24} />
           <span className="hidden sm:inline">GitHub</span>
         </a>
         <ConnectButton />
